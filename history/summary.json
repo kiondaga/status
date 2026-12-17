@@ -4,21 +4,21 @@
     "url": "https://kiondaga.org",
     "icon": "https://content.kiondaga.org/brand/Trademark/cropped-OA_Trademark-10-180x180.png",
     "slug": "website-production",
-    "status": "down",
+    "status": "up",
     "uptime": "99.96%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.93%",
+    "uptimeDay": "99.67%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
+    "uptimeYear": "99.92%",
     "time": 440,
-    "timeDay": 232,
-    "timeWeek": 256,
-    "timeMonth": 267,
+    "timeDay": 260,
+    "timeWeek": 262,
+    "timeMonth": 268,
     "timeYear": 449,
     "dailyMinutesDown": {
       "2026-05-22": 39,
       "2026-06-18": 351,
-      "2026-12-17": 1
+      "2026-12-17": 5
     }
   },
   {
@@ -153,21 +153,21 @@
     "url": "https://stats.kiondaga.org",
     "icon": "https://content.kiondaga.org/brand/Trademark/cropped-OA_Trademark-10-180x180.png",
     "slug": "statistics",
-    "status": "down",
+    "status": "up",
     "uptime": "99.96%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.68%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "99.93%",
-    "time": 1485,
-    "timeDay": 449,
-    "timeWeek": 421,
-    "timeMonth": 462,
-    "timeYear": 1277,
+    "time": 1482,
+    "timeDay": 533,
+    "timeWeek": 449,
+    "timeMonth": 469,
+    "timeYear": 1276,
     "dailyMinutesDown": {
       "2026-05-22": 34,
       "2026-06-18": 341,
-      "2026-12-17": 1
+      "2026-12-17": 5
     }
   },
   {
@@ -250,20 +250,20 @@
     "url": "https://kionda.ga/ping",
     "icon": "https://content.kiondaga.org/brand/Trademark/cropped-OA_Trademark-10-180x180.png",
     "slug": "url-shortener",
-    "status": "down",
+    "status": "up",
     "uptime": "99.87%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.70%",
+    "uptimeWeek": "99.96%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "99.99%",
     "time": 406,
-    "timeDay": 273,
-    "timeWeek": 306,
-    "timeMonth": 341,
+    "timeDay": 302,
+    "timeWeek": 312,
+    "timeMonth": 342,
     "timeYear": 441,
     "dailyMinutesDown": {
       "2026-05-22": 33,
-      "2026-12-17": 1
+      "2026-12-17": 4
     }
   }
 ]
